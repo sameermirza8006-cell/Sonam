@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sonam 🌹</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins, sans-serif}
+body{background:linear-gradient(180deg,#ff5f6d,#ffc371);color:white}
+.container{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:25px}
+h1{font-family:'Dancing Script',cursive;font-size:42px;margin-bottom:10px}
+h2{font-weight:300;margin-bottom:25px;font-size:18px}
+.rose{font-size:60px;animation:float 3s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.btn{background:white;color:#ff4d6d;border:none;padding:14px 28px;border-radius:40px;font-size:18px;cursor:pointer;transition:.3s;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.btn:active{transform:scale(.95)}
+.hidden{display:none;margin-top:25px;font-size:18px;max-width:500px;line-height:1.7}
+footer{margin-top:40px;font-size:13px;opacity:.9}
+.heart{position:fixed;top:-10px;font-size:18px;animation:fall linear infinite}
+@keyframes fall{0%{transform:translateY(-10vh)}100%{transform:translateY(110vh)}}
+.music{position:fixed;top:10px;right:15px;font-size:14px;opacity:.8}
+</style>
+</head>
+<body>
+
+<audio id="music" loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_4c2a8b1e9e.mp3?filename=romantic-love-112199.mp3" type="audio/mp3">
+</audio>
+
+<div class="music">🎵 Music On</div>
+
+<script>
+window.onload=function(){
+ document.getElementById("music").play().catch(()=>{});
+}
+for(let i=0;i<30;i++){
+ let heart=document.createElement("div");
+ heart.className="heart";
+ heart.innerHTML="❤";
+ heart.style.left=Math.random()*100+"vw";
+ heart.style.animationDuration=(Math.random()*4+4)+"s";
+ document.body.appendChild(heart);
+}
+</script>
+
+<div class="container">
+<div class="rose">🌹</div>
+<h1>Happy Rose Day Sonam ❤️</h1>
+<h2>You are the prettiest girl in my world</h2>
+<button class="btn" onclick="showMessage()">Tap Here Princess</button>
+<p id="msg" class="hidden">
+Dear Sonam ❤️<br><br>
+Jab se tum meri life me aayi ho,
+sab kuch beautiful lagne laga hai 🌸<br><br>
+Tumhari smile meri weakness hai,
+Tumhari voice meri favourite sound,
+Aur tum mera sab kuch ho 🥺❤️<br><br>
+Is Rose Day par main tumhe ek chhota sa rose 🌹 dena chahta hoon
+Aur kehna chahta hoon…<br><br>
+<b>I Love You So Much ❤️</b><br><br>
+Hamesha meri rehna 💍
+</p>
+<footer>Made with unlimited love ❤️</footer>
+</div>
+<script>
+function showMessage(){document.getElementById('msg').style.display='block'}
+</script>
+</body>
+</html>
